@@ -1,6 +1,9 @@
 
 Guia para *dummies*. Mesmo não sabendo nada de Java e Scala, a comunidade externa pode instalar, testar, etc. para se capacitar a opiniar e eventualmente até oferecer dicas de melhora nos algoritmos. Scala é simples e amigável: desde que seja possível rodar e testar amigavelmente.
 
+* [Guia para Linux/Debian](#ambiente-debian)
+* [Guia para MS-Windows](#ambiente-windows)
+
 ## Introdução geral
 Apesar de ser um projeto Scala e o [site Scala sugerir outra coisa](https://scala-lang.org/download/), a compilação deste projeto deve ser feita com o Apache Maven, conforme [Scala-lang/tutorials/scala-with-maven](https://docs.scala-lang.org/tutorials/scala-with-maven.html).
 
