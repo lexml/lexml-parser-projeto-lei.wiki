@@ -1,6 +1,12 @@
-Wiki do *lexml-parser-projeto-lei*.  
+Wiki do *lexml-parser-projeto-lei*.  Guias e outros detalhes.
 
-## Mensagem da comunidade externa
+* [[Guia de instalação]]
+* [[Guia rápido]] (de uso)
+* [[Guia de testes]]
+
+----
+
+## Sugestão da comunidade externa
 
 Estamos procurando gente interessada em testar e avaliar o `lexml-parser-projeto-lei`. Metas sugeridas:
 
@@ -10,9 +16,5 @@ Estamos procurando gente interessada em testar e avaliar o `lexml-parser-projeto
 
 3. (trabalho da comunidade externa) Levantamento das iniciativas similares e comparativo 
 
------
 
-* [[Guia de instalação]]
-* [[Guia rápido]] (de uso)
-* [[Guia de testes]]
 
