@@ -45,11 +45,15 @@ Pode-se rodar teste básico com
 
     mvn test
 
-Por fim, rodando!
+Por fim, rodando! Para saber qual arquivo rodar, consulte
 
-    java -jar target/lexml-parser-projeto-lei-VERSAO-onejar.jar [args....]
+    ls  -lh target/lexml-parser*.jar
 
-(como rodar e como usar argumentos, ver "Guia de uso")
+serão listados talvez 3 arquivos, o maior é o correto, por exemplo, `lexml-parser-projeto-lei-1.10.14-SNAPSHOT-onejar.jar`, onde `1.10.14-SNAPSHOT-onejar`  é a versão. A sintaxe  geral (qualquer valor de versão) para se executar o programa é
+
+    java -jar target/lexml-parser-projeto-lei-{VERSAO}-onejar.jar [args....]
+
+onde os argumentos dependem da tarefa que deseja desempenhar. No [[Guia rápido]] esses argumentos são melhor descritos.
 
 ## Ambiente Windows
 ...
