@@ -1,8 +1,8 @@
 Wiki do *lexml-parser-projeto-lei*.  Guias e outros detalhes.
 
-* [[Guia de instalação]]
-* [[Guia rápido]] (de uso)
-* [[Guia de testes]]
+* [[1. Guia de instalação]]
+* [[2. Guia rápido]] (de uso)
+* [[3. Guia de testes]]
 
 ----
 
