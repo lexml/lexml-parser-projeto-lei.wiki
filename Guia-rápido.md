@@ -4,15 +4,15 @@
 
 No [[Guia de instalação]] foi explicado como executar o programa via terminal:
 
-  java -jar target/lexml-parser-projeto-lei-{VERSAO}-onejar.jar [args....]
+     java -jar target/lexml-parser-projeto-lei-{VERSAO}-onejar.jar [args....]
 
 onde `{VERSAO}` é a versão desejada e `[args....]`, opcional, os argumentos. Podemos dizer que `java -jar target/lexml-parser-projeto-lei-{VERSAO}-onejar.jar` é o *lexparser*, e detalhar melhor os argumentos, distinguindo argumentos principais de *options*:
 
-    lexparser [parse|dumpProfiles|parseArticulacao] [options]
+     lexparser [parse|dumpProfiles|parseArticulacao] [options]
 
-* comando **parse**
-* comando **dumpProfiles**
-* ...
+* comando [**parse**](#usando-o-comando-parse)
+* comando [**dumpProfiles**](#usando-o-comando-dumpprofiles)
+* comando [**parseArticulacao**](#usando-o-comando-parseArticulacao)
 
 ## Usando o comando *parse*
 No terminal teremos
